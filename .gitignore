@@ -1,0 +1,7 @@
+venv/
+drone_dataset/
+runs/
+*.pt
+*.pyc
+__pycache__/
+.vs/
